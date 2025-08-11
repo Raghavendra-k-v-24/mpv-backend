@@ -1,0 +1,154 @@
+2025-08-02 22:09:10,975 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-02 22:09:10,975 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-02 22:09:10,977 - INFO -  * Restarting with stat
+2025-08-02 22:09:12,040 - WARNING -  * Debugger is active!
+2025-08-02 22:09:12,040 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:28:33,556 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\server.py', reloading
+2025-08-02 22:28:33,758 - INFO -  * Restarting with stat
+2025-08-02 22:28:34,938 - WARNING -  * Debugger is active!
+2025-08-02 22:28:34,941 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:31:19,123 - ERROR - Failed to upload file to s3.
+2025-08-02 22:31:19,124 - INFO - 127.0.0.1 - - [02/Aug/2025 22:31:19] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-08-02 22:31:44,224 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\utils.py', reloading
+2025-08-02 22:31:44,406 - INFO -  * Restarting with stat
+2025-08-02 22:31:45,474 - WARNING -  * Debugger is active!
+2025-08-02 22:31:45,478 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:31:50,728 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\utils.py', reloading
+2025-08-02 22:31:50,901 - INFO -  * Restarting with stat
+2025-08-02 22:31:51,905 - WARNING -  * Debugger is active!
+2025-08-02 22:31:51,910 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:35:10,345 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\utils.py', reloading
+2025-08-02 22:35:10,528 - INFO -  * Restarting with stat
+2025-08-02 22:35:11,619 - WARNING -  * Debugger is active!
+2025-08-02 22:35:11,622 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:35:13,765 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\utils.py', reloading
+2025-08-02 22:35:13,934 - INFO -  * Restarting with stat
+2025-08-02 22:35:14,962 - WARNING -  * Debugger is active!
+2025-08-02 22:35:14,966 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:35:25,419 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\utils.py', reloading
+2025-08-02 22:35:25,596 - INFO -  * Restarting with stat
+2025-08-02 22:35:26,596 - WARNING -  * Debugger is active!
+2025-08-02 22:35:26,599 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:37:00,146 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\utils.py', reloading
+2025-08-02 22:37:00,337 - INFO -  * Restarting with stat
+2025-08-02 22:37:01,410 - WARNING -  * Debugger is active!
+2025-08-02 22:37:01,413 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:37:04,604 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\utils.py', reloading
+2025-08-02 22:37:04,777 - INFO -  * Restarting with stat
+2025-08-02 22:37:05,811 - WARNING -  * Debugger is active!
+2025-08-02 22:37:05,815 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:37:24,590 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\server.py', reloading
+2025-08-02 22:37:24,778 - INFO -  * Restarting with stat
+2025-08-02 22:37:25,862 - WARNING -  * Debugger is active!
+2025-08-02 22:37:25,865 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:37:31,134 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\server.py', reloading
+2025-08-02 22:37:31,308 - INFO -  * Restarting with stat
+2025-08-02 22:37:32,357 - WARNING -  * Debugger is active!
+2025-08-02 22:37:32,361 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:37:36,574 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\utils.py', reloading
+2025-08-02 22:37:36,760 - INFO -  * Restarting with stat
+2025-08-02 22:37:37,782 - WARNING -  * Debugger is active!
+2025-08-02 22:37:37,785 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:37:42,007 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\utils.py', reloading
+2025-08-02 22:37:42,176 - INFO -  * Restarting with stat
+2025-08-02 22:37:43,231 - WARNING -  * Debugger is active!
+2025-08-02 22:37:43,234 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:38:18,993 - INFO - 127.0.0.1 - - [02/Aug/2025 22:38:18] "[31m[1mPOST /upload HTTP/1.1[0m" 400 -
+2025-08-02 22:38:38,416 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\server.py', reloading
+2025-08-02 22:38:38,609 - INFO -  * Restarting with stat
+2025-08-02 22:38:39,636 - WARNING -  * Debugger is active!
+2025-08-02 22:38:39,647 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:39:03,594 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\server.py', reloading
+2025-08-02 22:39:03,777 - INFO -  * Restarting with stat
+2025-08-02 22:39:04,797 - WARNING -  * Debugger is active!
+2025-08-02 22:39:04,801 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:40:01,996 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\server.py', reloading
+2025-08-02 22:40:02,208 - INFO -  * Restarting with stat
+2025-08-02 22:40:03,240 - WARNING -  * Debugger is active!
+2025-08-02 22:40:03,244 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:40:06,456 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\server.py', reloading
+2025-08-02 22:40:06,639 - INFO -  * Restarting with stat
+2025-08-02 22:40:07,605 - WARNING -  * Debugger is active!
+2025-08-02 22:40:07,608 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:40:24,355 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\utils.py', reloading
+2025-08-02 22:40:24,537 - INFO -  * Restarting with stat
+2025-08-02 22:40:25,534 - WARNING -  * Debugger is active!
+2025-08-02 22:40:25,538 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:40:27,728 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\utils.py', reloading
+2025-08-02 22:40:27,905 - INFO -  * Restarting with stat
+2025-08-02 22:40:28,950 - WARNING -  * Debugger is active!
+2025-08-02 22:40:28,956 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:40:31,384 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-02 22:40:31,384 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-02 22:40:31,385 - INFO -  * Restarting with stat
+2025-08-02 22:40:32,387 - WARNING -  * Debugger is active!
+2025-08-02 22:40:32,391 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:42:07,473 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-02 22:42:07,473 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-02 22:42:07,474 - INFO -  * Restarting with stat
+2025-08-02 22:42:08,518 - WARNING -  * Debugger is active!
+2025-08-02 22:42:08,522 - INFO -  * Debugger PIN: 999-497-940
+2025-08-02 22:42:47,501 - INFO - 127.0.0.1 - - [02/Aug/2025 22:42:47] "POST /upload HTTP/1.1" 200 -
+2025-08-02 22:43:25,612 - INFO - 127.0.0.1 - - [02/Aug/2025 22:43:25] "POST /upload HTTP/1.1" 200 -
+2025-08-02 22:49:10,703 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\utils.py', reloading
+2025-08-02 22:49:10,906 - INFO -  * Restarting with stat
+2025-08-02 22:49:11,953 - WARNING -  * Debugger is active!
+2025-08-02 22:49:11,957 - INFO -  * Debugger PIN: 999-497-940
+2025-08-04 10:54:24,482 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-04 10:54:24,482 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-04 10:54:24,484 - INFO -  * Restarting with stat
+2025-08-04 10:54:25,703 - WARNING -  * Debugger is active!
+2025-08-04 10:54:25,708 - INFO -  * Debugger PIN: 999-497-940
+2025-08-04 10:58:31,927 - INFO - 127.0.0.1 - - [04/Aug/2025 10:58:31] "POST /upload HTTP/1.1" 200 -
+2025-08-04 16:33:12,455 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-04 16:33:12,455 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-04 16:33:12,455 - INFO -  * Restarting with stat
+2025-08-04 16:33:13,455 - WARNING -  * Debugger is active!
+2025-08-04 16:33:13,468 - INFO -  * Debugger PIN: 999-497-940
+2025-08-04 17:03:17,217 - INFO - 127.0.0.1 - - [04/Aug/2025 17:03:17] "POST /upload HTTP/1.1" 200 -
+2025-08-04 17:05:16,779 - INFO - 127.0.0.1 - - [04/Aug/2025 17:05:16] "POST /upload HTTP/1.1" 200 -
+2025-08-06 10:06:40,543 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-06 10:06:40,543 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-06 10:06:40,543 - INFO -  * Restarting with stat
+2025-08-06 10:06:41,566 - WARNING -  * Debugger is active!
+2025-08-06 10:06:41,583 - INFO -  * Debugger PIN: 301-776-796
+2025-08-06 11:51:10,884 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-06 11:51:10,884 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-06 11:51:10,886 - INFO -  * Restarting with stat
+2025-08-06 11:51:11,915 - WARNING -  * Debugger is active!
+2025-08-06 11:51:11,923 - INFO -  * Debugger PIN: 968-591-981
+2025-08-06 17:37:29,233 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-06 17:37:29,233 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-06 17:37:29,235 - INFO -  * Restarting with stat
+2025-08-06 17:37:30,287 - WARNING -  * Debugger is active!
+2025-08-06 17:37:30,291 - INFO -  * Debugger PIN: 999-497-940
+2025-08-06 19:39:34,538 - INFO -  * Detected change in 'C:\\Users\\ragha\\Desktop\\Prisio\\PredictIf\\MyPrivateVault\\server\\server.py', reloading
+2025-08-06 19:39:34,736 - INFO -  * Restarting with stat
+2025-08-06 19:39:35,788 - WARNING -  * Debugger is active!
+2025-08-06 19:39:35,791 - INFO -  * Debugger PIN: 999-497-940
+2025-08-06 19:39:37,926 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-06 19:39:37,926 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-06 19:39:37,927 - INFO -  * Restarting with stat
+2025-08-06 19:39:38,528 - WARNING -  * Debugger is active!
+2025-08-06 19:39:38,528 - INFO -  * Debugger PIN: 999-497-940
+2025-08-07 09:19:07,137 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-07 09:19:07,137 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-07 09:19:07,139 - INFO -  * Restarting with stat
+2025-08-07 09:19:07,818 - WARNING -  * Debugger is active!
+2025-08-07 09:19:07,831 - INFO -  * Debugger PIN: 999-497-940
+2025-08-11 09:55:28,004 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-11 09:55:28,005 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 09:55:28,006 - INFO -  * Restarting with stat
+2025-08-11 09:55:28,590 - WARNING -  * Debugger is active!
+2025-08-11 09:55:28,607 - INFO -  * Debugger PIN: 301-776-796
